@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>Daniel Hayter | Product Leader, ex Gousto, Rocket Internet</title>
+        <title>Daniel Hayter | Head of Product, Fareportal | Toronto</title>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="Daniel Hayter is a Product Manager with a wide array of skills from research and ideation through to delivery. Love to meet new people & learn all about startups and businesses." />
+        <meta name="description" content="Daniel Hayter is a Toronto-based product leader with 15 years in ecommerce, currently Head of Product for hotels and car rentals at Fareportal." />
         <meta name="author" content="Daniel Hayter" />
         <link rel="icon" type="image/x-icon" href="dist/assets/favicon.ico" />
         <!-- Font Awesome icons (free version)-->
@@ -18,7 +18,9 @@
     </head>
     <body>
         <!-- Background Video-->
-        <video class="bg-video" playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop"><source src="dist/assets/mp4/bg.mp4" type="video/mp4" /></video>
+        <!-- Video loads only on larger screens; phones and reduced-motion users see the still poster -->
+        <video class="bg-video" playsinline="playsinline" autoplay="autoplay" muted="muted" loop="loop" poster="dist/assets/img/bg-poster.jpg" data-src="dist/assets/mp4/bg.mp4" aria-hidden="true"></video>
+        <script>(function(){var v=document.querySelector("video.bg-video,.hero video");if(!v)return;var c=navigator.connection||{};if(window.matchMedia("(min-width: 768px)").matches&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches&&!c.saveData){var s=document.createElement("source");s.src=v.getAttribute("data-src");s.type="video/mp4";v.appendChild(s);v.load();}})();</script>
         <!-- Masthead-->
         <div class="masthead">
             <div class="masthead-content text-white">

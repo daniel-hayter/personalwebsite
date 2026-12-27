@@ -135,9 +135,8 @@
   </header>
 
   <div class="hero">
-    <video autoplay muted loop playsinline aria-hidden="true">
-      <source src="dist/assets/mp4/bg.mp4" type="video/mp4">
-    </video>
+    <video autoplay muted loop playsinline aria-hidden="true" poster="dist/assets/img/bg-poster.jpg" data-src="dist/assets/mp4/bg.mp4"></video>
+    <script>(function(){var v=document.querySelector("video.bg-video,.hero video");if(!v)return;var c=navigator.connection||{};if(window.matchMedia("(min-width: 768px)").matches&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches&&!c.saveData){var s=document.createElement("source");s.src=v.getAttribute("data-src");s.type="video/mp4";v.appendChild(s);v.load();}})();</script>
     <div class="wrap">
       <div class="eyebrow" style="color:#9fd3e6">Website management for small &amp; medium businesses</div>
       <h1>Your website, kept current, secure and easy to find.</h1>
