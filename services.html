@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Website Management for Small Businesses | Daniel Hayter</title>
+  <meta name="description" content="Website management for small and medium businesses in Toronto and across Canada: content updates, hosting and maintenance, SEO and analytics, and new site builds.">
+  <meta name="author" content="Daniel Hayter">
+  <link rel="icon" type="image/x-icon" href="dist/assets/favicon.ico">
+  <link rel="canonical" href="https://danielhayter.com/services.html">
+
+  <!-- Social sharing previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Website Management for Small Businesses | Daniel Hayter">
+  <meta property="og:description" content="Keep your website current, secure and found. Content updates, hosting, SEO and new builds for small and medium businesses.">
+  <meta property="og:url" content="https://danielhayter.com/services.html">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Tinos:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ink: #1d2329;
+      --muted: #5b6670;
+      --line: #e3e7ea;
+      --bg: #ffffff;
+      --soft: #f5f7f8;
+      --accent: #1f6f8b;
+      --accent-dark: #17556b;
+      --radius: 10px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 18px;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    h1, h2, h3 { font-family: "Tinos", Georgia, serif; line-height: 1.2; margin: 0 0 .5em; }
+    a { color: var(--accent); }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+    /* Top bar */
+    .topbar { border-bottom: 1px solid var(--line); background: #fff; }
+    .topbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { font-family: "Tinos", Georgia, serif; font-weight: 700; font-size: 20px; color: var(--ink); text-decoration: none; }
+    .topbar nav a { margin-left: 22px; color: var(--muted); text-decoration: none; font-weight: 600; font-size: 16px; }
+    .topbar nav a:hover { color: var(--ink); }
+
+    /* Hero */
+    .hero { position: relative; overflow: hidden; color: #fff; background: #1d2329; }
+    .hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .35; }
+    .hero .wrap { position: relative; padding: 110px 24px 100px; }
+    .hero h1 { font-size: clamp(34px, 5vw, 54px); max-width: 760px; }
+    .hero p { font-size: 21px; max-width: 640px; color: #e8edf0; margin: 0 0 32px; }
+    .btn {
+      display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+      font-weight: 700; padding: 14px 26px; border-radius: var(--radius); border: 0; cursor: pointer;
+      font-size: 17px; font-family: inherit;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    .btn.ghost { background: transparent; border: 2px solid rgba(255,255,255,.7); margin-left: 10px; }
+    .btn.ghost:hover { background: rgba(255,255,255,.12); }
+
+    section { padding: 80px 0; }
+    section.alt { background: var(--soft); }
+    .lead { font-size: 20px; color: var(--muted); max-width: 680px; margin: 0 0 40px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 14px; font-weight: 700; color: var(--accent); margin-bottom: 10px; }
+
+    /* Services grid */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+    .card .icon { width: 44px; height: 44px; border-radius: 10px; background: #e6f1f5; display: grid; place-items: center; margin-bottom: 16px; }
+    .card .icon svg { width: 24px; height: 24px; stroke: var(--accent); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .card h3 { font-size: 23px; }
+    .card p { color: var(--muted); margin: 0 0 12px; }
+    .card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 16px; }
+
+    /* Why me */
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .points { list-style: none; padding: 0; margin: 0; }
+    .points li { padding: 0 0 20px 34px; position: relative; }
+    .points li::before {
+      content: ""; position: absolute; left: 0; top: 6px; width: 18px; height: 18px; border-radius: 50%;
+      background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/12px no-repeat;
+    }
+    .points strong { display: block; }
+    .points span { color: var(--muted); }
+
+    /* Steps */
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; counter-reset: step; }
+    .step { counter-increment: step; }
+    .step::before {
+      content: counter(step); display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%;
+      background: var(--ink); color: #fff; font-weight: 700; margin-bottom: 14px;
+    }
+    .step h3 { font-size: 21px; }
+    .step p { color: var(--muted); margin: 0; }
+
+    .form-note { font-size: 15px; color: var(--muted); }
+
+    footer { border-top: 1px solid var(--line); padding: 32px 0; color: var(--muted); font-size: 16px; }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer a { color: var(--muted); margin-left: 18px; }
+
+    @media (max-width: 760px) {
+      .two { grid-template-columns: 1fr; }
+      .topbar nav a:not(.cta) { display: none; }
+      .hero .wrap { padding: 80px 24px 70px; }
+      .btn.ghost { margin: 12px 0 0; }
+      section { padding: 60px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero video { display: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="/">Daniel Hayter</a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a class="cta" href="#contact">Get a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <video autoplay muted loop playsinline aria-hidden="true">
+      <source src="dist/assets/mp4/bg.mp4" type="video/mp4">
+    </video>
+    <div class="wrap">
+      <div class="eyebrow" style="color:#9fd3e6">Website management for small &amp; medium businesses</div>
+      <h1>Your website, kept current, secure and easy to find.</h1>
+      <p>You run the business. I'll look after the website: updates, hosting, search visibility and new builds, handled by someone with 15 years of ecommerce product experience.</p>
+      <a class="btn" href="#contact">Get a free quote</a>
+      <a class="btn ghost" href="#services">See services</a>
+    </div>
+  </div>
+
+  <main>
+    <section id="services">
+      <div class="wrap">
+        <div class="eyebrow">Services</div>
+        <h2>Everything your website needs, in one place</h2>
+        <p class="lead">Pick what you need. Most clients combine ongoing management with occasional bigger projects.</p>
+
+        <div class="grid">
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+            <h3>Content updates</h3>
+            <p>Send a quick email and the change goes live.</p>
+            <ul>
+              <li>Text, photos and prices</li>
+              <li>Menus, hours and events</li>
+              <li>New pages and promotions</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg></div>
+            <h3>Hosting &amp; maintenance</h3>
+            <p>Your site stays fast, safe and online.</p>
+            <ul>
+              <li>Domain and hosting management</li>
+              <li>Backups and software updates</li>
+              <li>Security and uptime checks</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg></div>
+            <h3>SEO &amp; analytics</h3>
+            <p>Get found by local customers and see what's working.</p>
+            <ul>
+              <li>Search engine basics</li>
+              <li>Google Business Profile</li>
+              <li>Simple monthly reports</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M8 14h4"/></svg></div>
+            <h3>New site builds</h3>
+            <p>A modern site that works on every phone.</p>
+            <ul>
+              <li>New sites and redesigns</li>
+              <li>Mobile-first and accessible</li>
+              <li>Moves from old platforms</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap two">
+        <div>
+          <div class="eyebrow">Why work with me</div>
+          <h2>A product leader, not just a web person</h2>
+          <p class="lead" style="margin-bottom:0">I've spent 15 years building ecommerce products that real customers use. I bring that same thinking to your site: what visitors need, what makes them get in touch, and how to measure it.</p>
+        </div>
+        <ul class="points">
+          <li><strong>One point of contact</strong><span>No agency hand-offs. You deal with me directly.</span></li>
+          <li><strong>Plain English</strong><span>Clear advice and no jargon, so you always know what you're paying for.</span></li>
+          <li><strong>Focused on results</strong><span>More calls, bookings and sales, not just a nicer-looking site.</span></li>
+          <li><strong>Based in Toronto</strong><span>Working with businesses across Ontario and the rest of Canada.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <div class="eyebrow">How it works</div>
+        <h2>Getting started is simple</h2>
+        <p class="lead">No long contracts to work out up front. We start with a conversation.</p>
+        <div class="steps">
+          <div class="step"><h3>Tell me about your business</h3><p>Email me what you need and a link to your current site, if you have one.</p></div>
+          <div class="step"><h3>Get a free review &amp; quote</h3><p>I'll look at your site and send a short review with a clear, fixed quote.</p></div>
+          <div class="step"><h3>I take it from there</h3><p>I'll handle the setup and changes. You'll get updates in plain English.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="alt">
+      <div class="wrap two">
+        <div>
+          <div class="eyebrow">Get a quote</div>
+          <h2>Let's talk about your website</h2>
+          <p class="lead">Tell me a bit about your business and what you need. I'll reply within two business days with next steps and a quote.</p>
+        </div>
+
+        <div class="card">
+          <h3>Email me</h3>
+          <p>Send a short note with your business name, your current website (if you have one) and what you need help with.</p>
+          <p style="margin:20px 0"><a class="btn" href="mailto:danhayter@gmail.com?subject=Website%20management%20quote">danhayter@gmail.com</a></p>
+          <p class="form-note">Prefer LinkedIn? <a href="https://www.linkedin.com/in/hayterdaniel/">Message me there</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span id="yr">2026</span> Daniel Hayter</span>
+      <span>
+        <a href="/">Home</a>
+        <a href="pressinterviews.html">Press</a>
+        <a href="https://www.linkedin.com/in/hayterdaniel/">LinkedIn</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
