@@ -153,3 +153,27 @@ footer a { color: var(--muted); margin-left: 18px; }
 
 /* Keep anchor targets clear of the sticky top bar */
 section[id] { scroll-margin-top: 72px; }
+
+/* Selected work */
+.work-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 22px; }
+.card.work { display: flex; flex-direction: column; }
+.work-meta { font-size: 14px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+.card.work h3 { margin-bottom: 2px; }
+.work-role { color: var(--accent); font-weight: 700; margin-bottom: 12px; }
+.card .stats { list-style: none; padding: 16px 0 0; margin: auto 0 0; border-top: 1px solid var(--line); display: grid; gap: 10px; }
+.card .stats li { display: grid; grid-template-columns: 92px 1fr; gap: 12px; align-items: baseline; }
+.card .stats strong { font-family: "Tinos", Georgia, serif; font-size: 24px; color: var(--ink); line-height: 1.1; }
+.card .stats span { color: var(--muted); font-size: 15px; line-height: 1.4; }
+.work-more { margin: 28px 0 0; }
+
+/* Small phones: the name already links home, so drop "Home" from the menu */
+.brand { white-space: nowrap; }
+@media (max-width: 480px) {
+  .topbar nav a { margin-left: 12px; font-size: 14px; }
+  .topbar nav a[href="/"] { display: none; }
+  .brand { font-size: 17px; }
+}
+
+/* Let long email addresses wrap on narrow screens */
+.two > * { min-width: 0; }
+.card .btn { overflow-wrap: anywhere; max-width: 100%; }
